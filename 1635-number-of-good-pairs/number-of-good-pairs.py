@@ -1,12 +1,9 @@
 class Solution(object):
     def numIdenticalPairs(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
-        seen = {}
-        pairs = 0
-        for n in nums:
-            pairs += seen.get(n, 0)
-            seen[n] = seen.get(n, 0) + 1
-        return pairs
+        counter=0
+        for i in range(len(nums)-1) :
+            for j in range(i + 1, len(nums)):
+                if nums[i]==nums[j]:
+                    counter+=1
+        return counter
+     
