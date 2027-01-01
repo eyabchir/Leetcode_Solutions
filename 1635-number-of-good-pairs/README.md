@@ -16,7 +16,7 @@
 <pre>
 <strong>Input:</strong> nums = [1,1,1,1]
 <strong>Output:</strong> 6
-<strong>Explanation:</strong> Each pair in the array are <em>good</em>.
+<strong>Explanation:</strong> Each pair in the array is <em>good</em>.
 </pre>
 
 <p><strong class="example">Example 3:</strong></p>
